@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1020">
+<title>Easy Top Up | Free Fire Diamonds</title>
+<style>
+:root{--bg:#0a1020;--panel:#151f37;--muted:#aab6d1;--text:#f6f8ff;--gold:#ffc857;--cyan:#61d7ff;--line:#2a385b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#263c68 0,transparent 34%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
+header{padding:15px max(4vw,16px);display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);background:#0a1020ef;position:sticky;top:0}
+.brand{font-weight:950;font-size:19px}.brand b{color:var(--gold)}.tag,.note{font-size:12px;color:var(--muted)}
+.wrap{max-width:1050px;margin:auto;padding:25px 16px 50px}.hero{text-align:center;padding:20px 0 25px}.pill{display:inline-block;border:1px solid #6c5a2d;color:var(--gold);padding:6px 12px;border-radius:30px;font-size:12px}
+h1{font-size:clamp(30px,6vw,46px);margin:14px 0 8px}.hero p{color:var(--muted);margin:0}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.card{background:linear-gradient(160deg,#192642,#121a2e);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:18px}
+h2{font-size:19px;margin:0 0 15px}.packages{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pkg{border:1px solid var(--line);border-radius:13px;padding:13px;background:#0e172b;cursor:pointer;text-align:left;color:var(--text)}
+.pkg.active,.pkg:hover{border-color:var(--gold);background:#302b25}.pkg strong{display:block;font-size:16px}.pkg span{color:var(--muted);font-size:12px}.pkg em{display:block;color:var(--gold);font-style:normal;font-weight:850;margin-top:7px}
+label{display:block;font-size:13px;color:#dce4f8;margin:13px 0 6px}input,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0b1427;color:white;font:inherit}
+.methods{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.method{padding:11px 5px;border-radius:10px;border:1px solid var(--line);background:#0b1427;color:white;cursor:pointer}.method.active{border-color:var(--cyan);background:#142d43}
+.payment,.summary{background:#0c1528;border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0}
+.number{font-size:23px;color:var(--gold);font-weight:950;letter-spacing:1px}.sumrow{display:flex;justify-content:space-between;gap:12px;margin:7px 0;color:var(--muted);font-size:14px}.total{color:white;font-weight:850;font-size:18px;border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.submit{width:100%;border:0;border-radius:12px;padding:14px;background:linear-gradient(90deg,#ffc857,#ff9d42);font-weight:900;font-size:16px;color:#201706;cursor:pointer}
+.note{line-height:1.65}.warning{border:1px solid #725a2d;background:#2a2418;color:#ffe6ae;padding:12px;border-radius:10px;font-size:12px;line-height:1.6}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px;border-top:1px solid var(--line)}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.card{padding:16px}.wrap{padding-top:15px}header{align-items:flex-start;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">💎 <b>EASY</b> TOP UP</div><div class="tag">Free Fire Diamond Store • Bangladesh</div></div><div class="tag">বাংলাদেশি টাকা (৳)</div></header>
+<main class="wrap">
+<section class="hero"><span class="pill">FREE FIRE DIAMOND TOP-UP</span><h1>Easy Top Up 💎</h1><p>প্যাকেজ বেছে নাও, Send Money করো, WhatsApp-এ অর্ডার পাঠাও।</p></section>
+<div class="layout">
+<section class="card">
+<h2>১. ডায়মন্ড প্যাকেজ বেছে নাও</h2>
+<div class="packages" id="packages">
+<button class="pkg active" data-d="25" data-p="25"><strong>💎 ২৫ Diamonds</strong><span>Starter pack</span><em>৳ ২৫</em></button>
+<button class="pkg" data-d="50" data-p="45"><strong>💎 ৫০ Diamonds</strong><span>Popular pack</span><em>৳ ৪৫</em></button>
+<button class="pkg" data-d="115" data-p="90"><strong>💎 ১১৫ Diamonds</strong><span>Value pack</span><em>৳ ৯০</em></button>
+<button class="pkg" data-d="240" data-p="180"><strong>💎 ২৪০ Diamonds</strong><span>Value pack</span><em>৳ ১৮০</em></button>
+<button class="pkg" data-d="610" data-p="450"><strong>💎 ৬১০ Diamonds</strong><span>Big pack</span><em>৳ ৪৫০</em></button>
+<button class="pkg" data-d="1240" data-p="890"><strong>💎 ১২৪০ Diamonds</strong><span>Mega pack</span><em>৳ ৮৯০</em></button>
+</div>
+<p class="note">দামগুলো নমুনা। চালু করার আগে নিজের ক্রয়মূল্য ও লাভ অনুযায়ী দাম ঠিক করে নিও।</p>
+</section>
+<section class="card">
+<h2>২. অর্ডারের তথ্য দাও</h2>
+<form id="orderForm">
+<label for="uid">Free Fire Player UID</label><input id="uid" inputmode="numeric" pattern="[0-9]{5,15}" maxlength="15" placeholder="৫–১৫ সংখ্যার Player UID" required>
+<p class="note">UID-এর ফরম্যাট চেক হবে। এটি Garena সার্ভার থেকে UID/Player Name যাচাই করে না।</p>
+<label for="player">Player Name (ঐচ্ছিক)</label><input id="player" maxlength="40" placeholder="Player Name লিখতে পারো">
+<label for="sender">যে নম্বর থেকে টাকা পাঠিয়েছ</label><input id="sender" inputmode="tel" pattern="01[0-9]{9}" maxlength="11" placeholder="01XXXXXXXXX" required>
+<label>পেমেন্ট মাধ্যম</label><div class="methods">
+<button type="button" class="method active" data-method="bKash">bKash</button>
+<button type="button" class="method" data-method="Nagad">Nagad</button>
+<button type="button" class="method" data-method="Rocket">Rocket</button>
+</div>
+<div class="payment"><div class="note">Personal নম্বর • Send Money</div><div class="number">01757743732</div><div class="note">টাকা পাঠানোর আগে নম্বরটি অ্যাপে মিলিয়ে নাও। PIN/OTP কাউকে দেবে না।</div></div>
+<label for="trx">Transaction ID (TrxID)</label><input id="trx" maxlength="60" placeholder="পেমেন্টের TrxID লিখো" required>
+<div class="summary"><div class="sumrow"><span>প্যাকেজ</span><b id="chosen">২৫ Diamonds</b></div><div class="sumrow"><span>পেমেন্ট মাধ্যম</span><b id="chosenMethod">bKash</b></div><div class="sumrow total"><span>মোট</span><b id="price">৳ ২৫</b></div></div>
+<button class="submit" type="submit">WhatsApp-এ অর্ডার পাঠাও</button>
+</form>
+</section>
+</div>
+<section class="card"><h2>অর্ডারের নিয়ম</h2>
+<ol style="color:#dce4f8;line-height:1.9;padding-left:20px">
+<li>ডায়মন্ড প্যাকেজ নির্বাচন করো।</li><li>উপরের নম্বরে bKash/Nagad/Rocket থেকে Send Money করো।</li>
+<li>UID, Sender নম্বর ও TrxID দিয়ে অর্ডার পাঠাও।</li><li>অ্যাডমিন পেমেন্ট যাচাই করে ডায়মন্ড পাঠাবে।</li>
+</ol>
+<div class="warning">সতর্কতা: এই সাইটে সরাসরি অনলাইন পেমেন্ট বা অটো ডায়মন্ড ডেলিভারি নেই। অর্ডার WhatsApp-এ যাবে। টাকা পাওয়ার বিষয়টি নিজের bKash/Nagad/Rocket অ্যাপে যাচাই না করে ডায়মন্ড পাঠাবে না।</div>
+</section>
+</main>
+<footer>© 2026 Easy Top Up • Independent fan-made store. Not affiliated with Garena.</footer>
+<script>
+let diamonds='25',price='25',method='bKash';
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.pkg').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.pkg').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+ diamonds=b.dataset.d;price=b.dataset.p;
+ $('chosen').textContent=Number(diamonds).toLocaleString('en-US')+' Diamonds';
+ $('price').textContent='৳ '+Number(price).toLocaleString('en-US');
+}));
+document.querySelectorAll('.method').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.method').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+ method=b.dataset.method;$('chosenMethod').textContent=method;
+}));
+$('orderForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const uid=$('uid').value.trim(),sender=$('sender').value.trim(),trx=$('trx').value.trim();
+ if(!/^[0-9]{5,15}$/.test(uid)){alert('সঠিক ৫–১৫ সংখ্যার UID লিখো।');return;}
+ if(!/^01[0-9]{9}$/.test(sender)){alert('সঠিক ১১ সংখ্যার বাংলাদেশি মোবাইল নম্বর লিখো।');return;}
+ const msg=[
+ '🛒 *Easy Top Up Order*','Package: '+diamonds+' Diamonds','Price: ৳'+price,
+ 'Player UID: '+uid,'Player Name: '+($('player').value.trim()||'Not provided'),
+ 'Payment: '+method,'Sender Number: '+sender,'TrxID: '+trx,
+ 'Please verify payment and confirm my order.'
+ ].join('\n');
+ window.open('https://wa.me/8801757743732?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body></html>
